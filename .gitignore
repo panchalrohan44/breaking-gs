@@ -11,6 +11,18 @@ dist-ssr/
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.pypirc
+.aws/
+.azure/
+.config/gcloud/
+.docker/config.json
+**/credentials.json
+**/service-account*.json
 
 # Logs & OS files
 npm-debug.log*
